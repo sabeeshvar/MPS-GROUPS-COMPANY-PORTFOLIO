@@ -30,7 +30,7 @@ export function StatsBar() {
   ];
 
   return (
-    <section className="bg-[#1b3022] text-[#fcf9f8] py-10 border-y border-[#775a19]/40 relative z-10 shadow-inner">
+    <section className="bg-[#1b3022]/90 backdrop-blur-xl text-[#fcf9f8] py-10 border-y border-[#775a19]/40 relative z-10 shadow-inner">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 reveal-init">
           {stats.map((stat, idx) => {
@@ -38,9 +38,9 @@ export function StatsBar() {
             return (
               <div 
                 key={idx} 
-                className="flex items-start gap-4 p-4 rounded-md bg-[#061b0e]/60 border border-[#fed488]/20 card-hover-lift"
+                className="flex items-start gap-4 p-5 rounded-lg glass-card-dark card-hover-lift"
               >
-                <div className="w-10 h-10 rounded-md bg-[#fed488]/20 border border-[#fed488]/40 flex items-center justify-center text-[#fed488] shrink-0">
+                <div className="w-10 h-10 rounded-md bg-[#fed488]/20 border border-[#fed488]/40 flex items-center justify-center text-[#fed488] shrink-0 backdrop-blur-sm">
                   <IconComponent className="w-5 h-5 text-[#fed488]" />
                 </div>
                 <div className="space-y-0.5">

@@ -20,10 +20,10 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-[#061b0e] text-[#fcf9f8] pt-16 pb-12 border-t border-[#775a19]/40 relative overflow-hidden">
+    <footer className="bg-[#061b0e]/95 backdrop-blur-2xl text-[#fcf9f8] pt-16 pb-12 border-t border-[#775a19]/40 relative overflow-hidden">
       
       {/* Background Constellation Pattern */}
-      <div className="absolute inset-0 bg-constellation-dark opacity-40 pointer-events-none" />
+      <div className="absolute inset-0 bg-constellation-dark opacity-30 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -33,24 +33,24 @@ export function Footer() {
           {/* Brand Info (Span 2) */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-md bg-[#1b3022] border border-[#fed488]/40 flex items-center justify-center text-[#fed488] shadow-md">
+              <div className="w-10 h-10 rounded-lg bg-[#1b3022] border border-[#fed488]/40 flex items-center justify-center text-[#fed488] shadow-md backdrop-blur-md">
                 <Leaf className="w-5 h-5 text-[#fed488]" />
               </div>
               <div>
                 <span className="font-heading font-extrabold text-2xl tracking-tight text-[#fcf9f8]">
                   MPS GROUPS
                 </span>
-                <p className="text-[10px] uppercase font-semibold text-[#fed488] tracking-widest -mt-1">
+                <p className="text-[10px] uppercase font-bold text-[#fed488] tracking-widest -mt-1">
                   Sustainable Innovation Ventures
                 </p>
               </div>
             </div>
 
             <p className="text-xs text-[#c3c8c1] leading-relaxed max-w-sm">
-              Pioneering circular bio-materials and seed-embedded packaging from Indian agricultural waste streams. Turning environmental burden into ecological growth.
+              Pioneering circular bio-materials, GrowPack™, and EcoSeed Pack™ from Indian agricultural waste streams. Turning environmental burden into ecological growth.
             </p>
 
-            <div className="pt-2 text-xs text-[#fed488] font-semibold flex items-center gap-2">
+            <div className="pt-2 text-xs text-[#fed488] font-bold flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#fed488] animate-pulse" />
               <span>Udyam Registered MSME Enterprise</span>
             </div>
@@ -71,17 +71,17 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Products & R&D */}
+          {/* Innovations */}
           <div className="space-y-3">
             <h4 className="font-heading font-bold text-sm text-[#fed488] uppercase tracking-wider">
               Innovations
             </h4>
             <ul className="space-y-2 text-xs font-medium text-[#c3c8c1]">
-              <li><a href="#growpack" className="hover:text-[#fed488] transition-colors">GrowPack™ Seed Packaging</a></li>
-              <li><a href="#products" className="hover:text-[#fed488] transition-colors">BioPulp Mould™ Trays</a></li>
-              <li><a href="#products" className="hover:text-[#fed488] transition-colors">AgroFilm Eco™ Bio-Films</a></li>
+              <li><a href="#products" className="hover:text-[#fed488] transition-colors">EcoSeed Pack™ Cups</a></li>
+              <li><a href="#products" className="hover:text-[#fed488] transition-colors">EcoSeed Pack™ Bags</a></li>
+              <li><a href="#products" className="hover:text-[#fed488] transition-colors">EcoSeed Pack™ Containers</a></li>
               <li><a href="#our-story" className="hover:text-[#fed488] transition-colors">Our Circular Story</a></li>
-              <li><a href="#contact" className="hover:text-[#fed488] transition-colors">Commercial Samples</a></li>
+              <li><a href="#contact" className="hover:text-[#fed488] transition-colors">Founder Contacts</a></li>
             </ul>
           </div>
 
@@ -91,11 +91,11 @@ export function Footer() {
               Stay Updated
             </h4>
             <p className="text-xs text-[#c3c8c1]">
-              Subscribe to receiving progress updates, bio-material R&D logs, and product availability.
+              Subscribe to receive progress updates, bio-material R&D logs, and product availability.
             </p>
 
             {subscribed ? (
-              <div className="p-3 rounded bg-[#1b3022] border border-[#fed488] text-xs font-semibold text-[#fed488] flex items-center gap-2">
+              <div className="p-3 rounded-md bg-[#1b3022] border border-[#fed488] text-xs font-bold text-[#fed488] flex items-center gap-2 shadow-inner">
                 <CheckCircle2 className="w-4 h-4 shrink-0" />
                 <span>Subscribed! Thank you for following our journey.</span>
               </div>
@@ -108,12 +108,12 @@ export function Footer() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="Enter business email..."
-                    className="w-full px-3 py-2.5 bg-[#1b3022] border border-[#775a19] rounded text-xs text-[#fcf9f8] placeholder-[#c3c8c1]/60 focus:outline-none focus:ring-1 focus:ring-[#fed488]"
+                    className="w-full px-3 py-2.5 bg-[#1b3022]/80 border border-[#775a19] rounded-md text-xs text-[#fcf9f8] placeholder-[#c3c8c1]/60 focus:outline-none focus:ring-1 focus:ring-[#fed488] backdrop-blur-sm"
                   />
                 </div>
                 <button
                   type="submit"
-                  className="w-full flex items-center justify-center gap-2 px-4 py-2 bg-[#fed488] text-[#061b0e] font-extrabold uppercase text-xs rounded hover:bg-[#fed488]/90 transition-colors"
+                  className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-[#fed488] text-[#061b0e] font-extrabold uppercase text-xs rounded-md hover:bg-[#fed488]/90 transition-colors shadow-md"
                 >
                   <Send className="w-3.5 h-3.5" />
                   Stay Updated
@@ -135,7 +135,7 @@ export function Footer() {
             <a href="#contact" className="hover:text-[#fed488] transition-colors">Terms of Service</a>
             <button
               onClick={scrollToTop}
-              className="p-2 rounded bg-[#1b3022] border border-[#775a19]/50 text-[#fed488] hover:bg-[#775a19] hover:text-[#fcf9f8] transition-colors"
+              className="p-2 rounded-md bg-[#1b3022] border border-[#775a19]/50 text-[#fed488] hover:bg-[#775a19] hover:text-[#fcf9f8] transition-colors shadow-sm"
               aria-label="Back to top"
             >
               <ArrowUp className="w-4 h-4" />

@@ -3,10 +3,13 @@ import { ArrowRight, Sparkles, Sprout, ShieldCheck, ChevronRight } from 'lucide-
 
 export function Hero() {
   return (
-    <section id="home" className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-constellation">
+    <section id="home" className="relative pt-36 pb-24 md:pt-44 md:pb-32 overflow-hidden bg-constellation">
       
+      {/* Background Soft Glow Accents */}
+      <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-gradient-to-br from-[#fed488]/15 via-[#1b3022]/10 to-transparent rounded-full blur-3xl pointer-events-none" />
+
       {/* Faint Decorative SVG Curved Lines Accents */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-30">
+      <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-25">
         <svg className="absolute -top-24 -left-24 w-[600px] h-[600px] text-[#775a19]" viewBox="0 0 600 600" fill="none" stroke="currentColor">
           <path d="M0,300 C150,100 350,500 600,300" strokeWidth="2" strokeDasharray="6 6" />
           <path d="M50,150 C200,450 400,150 550,450" strokeWidth="1.5" />
@@ -20,8 +23,8 @@ export function Hero() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center space-y-8 reveal-init">
           
-          {/* Uppercase Tagline Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1b3022]/10 border border-[#1b3022]/20 text-[#061b0e] text-xs font-semibold uppercase tracking-wider shadow-sm">
+          {/* Glassmorphic Uppercase Tagline Badge */}
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-pill text-[#061b0e] text-xs font-bold uppercase tracking-wider shadow-sm">
             <Sparkles className="w-3.5 h-3.5 text-[#775a19]" />
             <span>Sustainable Packaging · Circular Innovation · India</span>
           </div>
@@ -36,14 +39,14 @@ export function Hero() {
 
           {/* Subtext Paragraph */}
           <p className="text-base sm:text-lg md:text-xl text-[#434843] max-w-3xl mx-auto leading-relaxed font-normal">
-            <strong className="text-[#061b0e] font-semibold">MPS GROUPS</strong> upcycles India’s agricultural waste streams into high-performance circular materials. Introducing <span className="underline decoration-[#fed488] decoration-4 underline-offset-4 font-semibold text-[#061b0e]">GrowPack™</span> — our flagship seed-embedded biodegradable packaging engineered from bagasse, banana fiber, and rice husk.
+            <strong className="text-[#061b0e] font-semibold">MPS GROUPS</strong> upcycles India’s agricultural waste streams into high-performance circular materials. Introducing <span className="underline decoration-[#fed488] decoration-4 underline-offset-4 font-semibold text-[#061b0e]">GrowPack™</span> & <span className="underline decoration-[#fed488] decoration-4 underline-offset-4 font-semibold text-[#061b0e]">EcoSeed Pack™</span> — seed-embedded biodegradable packaging engineered from bagasse, banana fiber, and rice husk.
           </p>
 
           {/* CTA Buttons */}
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href="#growpack"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-[#fcf9f8] bg-[#061b0e] hover:bg-[#1b3022] rounded-md shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-[#fcf9f8] bg-[#061b0e] hover:bg-[#1b3022] rounded-md shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 active:translate-y-0 border border-[#fed488]/30"
             >
               <Sprout className="w-4 h-4 text-[#fed488]" />
               Explore GrowPack™
@@ -52,7 +55,7 @@ export function Hero() {
 
             <a
               href="#products"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-[#775a19] bg-[#fed488]/30 hover:bg-[#fed488]/60 border border-[#775a19]/30 rounded-md shadow-sm transition-all transform hover:-translate-y-0.5"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-[#775a19] glass-pill hover:bg-[#fed488]/50 rounded-md shadow-sm transition-all transform hover:-translate-y-0.5"
             >
               <span>View Product Lineup</span>
               <ChevronRight className="w-4 h-4" />
@@ -60,16 +63,16 @@ export function Hero() {
           </div>
 
           {/* Quick Highlight Pills */}
-          <div className="pt-8 flex flex-wrap justify-center items-center gap-6 text-xs text-[#434843] font-medium border-t border-[#c3c8c1]/40 max-w-2xl mx-auto">
-            <div className="flex items-center gap-2">
+          <div className="pt-8 flex flex-wrap justify-center items-center gap-6 text-xs text-[#434843] font-semibold border-t border-[#c3c8c1]/30 max-w-2xl mx-auto">
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/50 backdrop-blur-sm border border-[#c3c8c1]/40">
               <ShieldCheck className="w-4 h-4 text-[#775a19]" />
               <span>100% Bio-degradable & Plastic-Free</span>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/50 backdrop-blur-sm border border-[#c3c8c1]/40">
               <Sprout className="w-4 h-4 text-[#775a19]" />
               <span>Native Seed Sprouting Technology</span>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/50 backdrop-blur-sm border border-[#c3c8c1]/40">
               <div className="w-2 h-2 rounded-full bg-[#775a19]" />
               <span>MSME Registered Enterprise</span>
             </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, Check, AlertTriangle, ShieldCheck, Flame, Recycle, Sprout } from 'lucide-react';
+import { X, Check, ShieldCheck, Flame, Sprout } from 'lucide-react';
 
 export function ProblemSolution() {
   const problems = [
@@ -38,7 +38,7 @@ export function ProblemSolution() {
         
         {/* Section Title */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16 reveal-init">
-          <span className="text-xs font-semibold uppercase tracking-wider text-[#775a19] bg-[#fed488]/30 px-3 py-1 rounded-full border border-[#775a19]/20">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#775a19] glass-pill px-3 py-1.5 rounded-full">
             The Circular Challenge
           </span>
           <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#061b0e]">
@@ -53,11 +53,11 @@ export function ProblemSolution() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch reveal-init">
           
           {/* Left Side: The Problem */}
-          <div className="p-6 sm:p-8 rounded-md bg-[#f6f3f2] border border-[#c3c8c1] space-y-6 flex flex-col justify-between card-hover-lift">
+          <div className="p-6 sm:p-8 rounded-xl glass-card space-y-6 flex flex-col justify-between card-hover-lift">
             <div>
               <div className="flex items-center justify-between pb-4 border-b border-[#c3c8c1]">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-md bg-red-100 border border-red-200 flex items-center justify-center text-red-700">
+                  <div className="w-10 h-10 rounded-lg bg-red-100/80 backdrop-blur-sm border border-red-200 flex items-center justify-center text-red-700 shadow-sm">
                     <Flame className="w-5 h-5" />
                   </div>
                   <div>
@@ -67,7 +67,7 @@ export function ProblemSolution() {
                     <p className="text-xs text-[#434843] font-medium">Environmental & Agricultural Impact</p>
                   </div>
                 </div>
-                <span className="text-xs font-bold uppercase tracking-wider text-red-700 bg-red-50 px-2.5 py-1 rounded border border-red-200">
+                <span className="text-xs font-bold uppercase tracking-wider text-red-700 bg-red-50/80 px-2.5 py-1 rounded-md border border-red-200">
                   Current Status
                 </span>
               </div>
@@ -75,7 +75,7 @@ export function ProblemSolution() {
               <div className="mt-6 space-y-5">
                 {problems.map((prob, idx) => (
                   <div key={idx} className="flex items-start gap-4">
-                    <div className="w-6 h-6 rounded bg-red-100 text-red-700 flex items-center justify-center shrink-0 mt-0.5 border border-red-200">
+                    <div className="w-6 h-6 rounded-md bg-red-100 text-red-700 flex items-center justify-center shrink-0 mt-0.5 border border-red-200">
                       <X className="w-4 h-4" />
                     </div>
                     <div>
@@ -91,17 +91,17 @@ export function ProblemSolution() {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-[#c3c8c1] text-xs font-medium text-red-800 bg-red-50/50 p-3 rounded">
+            <div className="pt-4 border-t border-[#c3c8c1] text-xs font-medium text-red-800 bg-red-50/60 p-3 rounded-md border border-red-200/50">
               ⚠️ Result: Over 30 million tonnes of agro-waste burned annually + persistent packaging land pollution.
             </div>
           </div>
 
-          {/* Right Side: MPS GROUPS & GrowPack Solution (Card with dark container background) */}
-          <div className="p-6 sm:p-8 rounded-md bg-[#1b3022] text-[#fcf9f8] border border-[#775a19]/40 space-y-6 flex flex-col justify-between shadow-xl card-hover-lift">
+          {/* Right Side: MPS GROUPS & GrowPack Solution (Glassmorphic Container Card) */}
+          <div className="p-6 sm:p-8 rounded-xl glass-card-container text-[#fcf9f8] space-y-6 flex flex-col justify-between card-hover-lift">
             <div>
               <div className="flex items-center justify-between pb-4 border-b border-[#775a19]/40">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-md bg-[#fed488] text-[#061b0e] flex items-center justify-center font-bold shadow">
+                  <div className="w-10 h-10 rounded-lg bg-[#fed488] text-[#061b0e] flex items-center justify-center font-bold shadow-md">
                     <Sprout className="w-5 h-5" />
                   </div>
                   <div>
@@ -111,7 +111,7 @@ export function ProblemSolution() {
                     <p className="text-xs text-[#c3c8c1]">MPS GROUPS Circular Innovation</p>
                   </div>
                 </div>
-                <span className="text-xs font-bold uppercase tracking-wider text-[#061b0e] bg-[#fed488] px-2.5 py-1 rounded shadow-sm">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#061b0e] bg-[#fed488] px-2.5 py-1 rounded-md shadow-sm">
                   100% Circular
                 </span>
               </div>
@@ -119,7 +119,7 @@ export function ProblemSolution() {
               <div className="mt-6 space-y-5">
                 {solutions.map((sol, idx) => (
                   <div key={idx} className="flex items-start gap-4">
-                    <div className="w-6 h-6 rounded bg-[#fed488] text-[#061b0e] flex items-center justify-center shrink-0 mt-0.5 font-bold shadow-sm">
+                    <div className="w-6 h-6 rounded-md bg-[#fed488] text-[#061b0e] flex items-center justify-center shrink-0 mt-0.5 font-bold shadow-sm">
                       <Check className="w-4 h-4 stroke-[3]" />
                     </div>
                     <div>
@@ -135,7 +135,7 @@ export function ProblemSolution() {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-[#775a19]/40 text-xs font-semibold text-[#fed488] bg-[#061b0e]/80 p-3 rounded border border-[#fed488]/20 flex items-center gap-2">
+            <div className="pt-4 border-t border-[#775a19]/40 text-xs font-semibold text-[#fed488] bg-[#061b0e]/70 p-3 rounded-md border border-[#fed488]/20 flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-[#fed488] shrink-0" />
               <span>🌱 Zero plastic, zero toxic residue — only organic growth and regenerated soil.</span>
             </div>

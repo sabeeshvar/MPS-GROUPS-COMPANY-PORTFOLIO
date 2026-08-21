@@ -9,7 +9,7 @@ export function HowItWorks() {
       subtitle: "Commercial & Transit Packaging",
       icon: PackageCheck,
       desc: "GrowPack™ serves as high-durability, shock-resistant protective packaging for products, electronics, and goods.",
-      badgeColor: "bg-[#061b0e] text-[#fed488]",
+      badgeColor: "bg-[#061b0e]/90 text-[#fed488]",
     },
     {
       stepNumber: "02",
@@ -17,7 +17,7 @@ export function HowItWorks() {
       subtitle: "100% Home Compostable",
       icon: Trash2,
       desc: "After unboxing, discard GrowPack™ in garden soil, potted plants, or compost bins — zero industrial facilities required.",
-      badgeColor: "bg-[#775a19] text-[#fcf9f8]",
+      badgeColor: "bg-[#775a19]/90 text-[#fcf9f8]",
     },
     {
       stepNumber: "03",
@@ -25,7 +25,7 @@ export function HowItWorks() {
       subtitle: "Seed Germination & Mulch",
       icon: Sprout,
       desc: "Within days, water activates dormant native seeds. The organic agro-fiber matrix decomposes into bio-nutrient plant soil.",
-      badgeColor: "bg-[#1b3022] text-[#fed488]",
+      badgeColor: "bg-[#1b3022]/90 text-[#fed488]",
     },
   ];
 
@@ -35,7 +35,7 @@ export function HowItWorks() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16 reveal-init">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#fed488]/40 border border-[#775a19]/30 text-[#775a19] text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-pill text-[#775a19] text-xs font-bold uppercase tracking-wider shadow-sm">
             <Sparkles className="w-3.5 h-3.5" />
             <span>The Zero-Waste Circular Journey</span>
           </div>
@@ -55,11 +55,11 @@ export function HowItWorks() {
             return (
               <div
                 key={idx}
-                className="relative p-6 sm:p-8 rounded-md bg-[#f6f3f2] border border-[#c3c8c1] shadow-sm flex flex-col justify-between card-hover-lift"
+                className="relative p-6 sm:p-8 rounded-xl glass-card flex flex-col justify-between card-hover-lift"
               >
                 {/* Connecting Arrow for Desktop */}
                 {idx < steps.length - 1 && (
-                  <div className="hidden md:block absolute -right-5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-[#fed488] border-2 border-[#061b0e] flex items-center justify-center text-[#061b0e] shadow">
+                  <div className="hidden md:block absolute -right-5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-[#fed488] border-2 border-[#061b0e] flex items-center justify-center text-[#061b0e] shadow-md">
                     <ArrowRight className="w-4 h-4" />
                   </div>
                 )}
@@ -67,7 +67,7 @@ export function HowItWorks() {
                 <div>
                   <div className="flex items-center justify-between mb-6">
                     {/* Circular Icon Badge */}
-                    <div className={`w-14 h-14 rounded-full ${step.badgeColor} flex items-center justify-center shadow-md`}>
+                    <div className={`w-14 h-14 rounded-full ${step.badgeColor} backdrop-blur-md flex items-center justify-center shadow-md border border-[#fed488]/30`}>
                       <IconComp className="w-7 h-7" />
                     </div>
                     {/* Step Number */}
@@ -79,7 +79,7 @@ export function HowItWorks() {
                   <h3 className="font-heading font-extrabold text-2xl text-[#061b0e] mb-1">
                     {step.title}
                   </h3>
-                  <p className="text-xs font-semibold text-[#775a19] uppercase tracking-wider mb-4">
+                  <p className="text-xs font-bold text-[#775a19] uppercase tracking-wider mb-4">
                     {step.subtitle}
                   </p>
                   <p className="text-sm text-[#434843] leading-relaxed">
