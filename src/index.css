@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #fcf9f8;
+    color: #434843;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+/* Background Constellation Dot Pattern */
+.bg-constellation {
+  background-image: radial-gradient(rgba(6, 27, 14, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-constellation-dark {
+  background-image: radial-gradient(rgba(254, 212, 136, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Gradient text effect on hero headline (green to gold, top to bottom) */
+.gradient-text-green-gold {
+  background: linear-gradient(180deg, #061b0e 0%, #775a19 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Micro-interactions and hover animations */
+.nav-link-hover {
+  position: relative;
+}
+
+.nav-link-hover::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #775a19;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link-hover:hover::after {
+  width: 100%;
+}
+
+.card-hover-lift {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+
+.card-hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px -6px rgba(6, 27, 14, 0.08), 0 4px 10px -2px rgba(6, 27, 14, 0.04);
+}
+
+/* 
+ * Safe Progressive Scroll Reveal:
+ * Elements default to visible (opacity: 1).
+ * When JS initializes and attaches observer, .js-enabled class is added to <html>.
+ * Only then do .reveal-init and .fade-up get opacity: 0 and transform for scroll entrance.
+ * If JS fails or is slow, content remains 100% VISIBLE!
+ */
+
+/* Fallback: default state is fully visible */
+.reveal-init,
+.fade-up {
+  opacity: 1;
+  transform: none;
+}
+
+/* When JS is enabled and active */
+html.js-enabled .reveal-init,
+html.js-enabled .fade-up {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html.js-enabled .reveal-init.reveal-active,
+html.js-enabled .reveal-init.in,
+html.js-enabled .fade-up.reveal-active,
+html.js-enabled .fade-up.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-init,
+  .fade-up,
+  html.js-enabled .reveal-init,
+  html.js-enabled .fade-up {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .card-hover-lift:hover {
+    transform: none !important;
+  }
+  .animate-pulse-subtle, .animate-float {
+    animation: none !important;
+  }
+}
