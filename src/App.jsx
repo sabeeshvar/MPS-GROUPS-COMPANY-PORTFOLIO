@@ -7,11 +7,8 @@ import { ProblemSolution } from './components/ProblemSolution';
 import { GrowPackDetail } from './components/GrowPackDetail';
 import { HowItWorks } from './components/HowItWorks';
 import { OurStory } from './components/OurStory';
-import { Testimonials } from './components/Testimonials';
-import { PressMedia } from './components/PressMedia';
 import { Team } from './components/Team';
 import { Contact } from './components/Contact';
-import { FloatingCTA } from './components/FloatingCTA';
 import { Footer } from './components/Footer';
 import { useScrollReveal } from './hooks/useScrollReveal';
 
@@ -30,12 +27,9 @@ export default function App() {
         <GrowPackDetail />
         <HowItWorks />
         <OurStory />
-        <Testimonials />
-        <PressMedia />
         <Team />
         <Contact />
       </main>
-      <FloatingCTA />
       <Footer />
     </div>
   );
