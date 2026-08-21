@@ -33,29 +33,37 @@
   -webkit-text-fill-color: transparent;
 }
 
-/* Glassmorphism Design System Tokens */
+/* Glassmorphism System Utilities */
 .glass-card {
-  background: rgba(252, 249, 248, 0.72);
+  background: rgba(255, 255, 255, 0.65);
   backdrop-filter: blur(16px) saturate(160%);
   -webkit-backdrop-filter: blur(16px) saturate(160%);
-  border: 1px solid rgba(6, 27, 14, 0.12);
-  box-shadow: 0 8px 32px 0 rgba(6, 27, 14, 0.05), inset 0 1px 1px 0 rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(27, 48, 34, 0.12);
+  box-shadow: 0 8px 32px 0 rgba(6, 27, 14, 0.08), inset 0 1px 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.glass-card-gold {
+  background: rgba(254, 212, 136, 0.15);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(254, 212, 136, 0.35);
+  box-shadow: 0 8px 32px 0 rgba(6, 27, 14, 0.08);
 }
 
 .glass-card-dark {
-  background: rgba(6, 27, 14, 0.88);
+  background: rgba(6, 27, 14, 0.85);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border: 1px solid rgba(254, 212, 136, 0.28);
-  box-shadow: 0 12px 40px 0 rgba(6, 27, 14, 0.35), inset 0 1px 1px 0 rgba(254, 212, 136, 0.15);
+  border: 1px solid rgba(254, 212, 136, 0.25);
+  box-shadow: 0 12px 36px 0 rgba(6, 27, 14, 0.3), inset 0 1px 1px 0 rgba(254, 212, 136, 0.2);
 }
 
 .glass-card-container {
-  background: rgba(27, 48, 34, 0.85);
+  background: rgba(27, 48, 34, 0.82);
   backdrop-filter: blur(18px) saturate(170%);
   -webkit-backdrop-filter: blur(18px) saturate(170%);
-  border: 1px solid rgba(254, 212, 136, 0.35);
-  box-shadow: 0 12px 36px 0 rgba(6, 27, 14, 0.25), inset 0 1px 1px 0 rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(254, 212, 136, 0.3);
+  box-shadow: 0 12px 36px 0 rgba(6, 27, 14, 0.25), inset 0 1px 1px 0 rgba(255, 255, 255, 0.15);
 }
 
 .glass-pill {
@@ -66,13 +74,24 @@
 }
 
 .glass-nav {
-  background: rgba(252, 249, 248, 0.82);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  background: rgba(252, 249, 248, 0.65);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
   border-bottom: 1px solid rgba(6, 27, 14, 0.1);
 }
 
-/* Micro-interactions and hover animations */
+/* Ambient Glow Orbs */
+.glow-orb-green {
+  background: radial-gradient(circle, rgba(27, 48, 34, 0.22) 0%, rgba(6, 27, 14, 0) 70%);
+  filter: blur(80px);
+}
+
+.glow-orb-gold {
+  background: radial-gradient(circle, rgba(254, 212, 136, 0.35) 0%, rgba(119, 90, 25, 0) 70%);
+  filter: blur(80px);
+}
+
+/* Hover Lift and Glow Effects */
 .nav-link-hover {
   position: relative;
 }
@@ -98,7 +117,7 @@
 
 .card-hover-lift:hover {
   transform: translateY(-6px) scale(1.01);
-  box-shadow: 0 20px 40px -10px rgba(6, 27, 14, 0.12), 0 8px 16px -4px rgba(6, 27, 14, 0.06);
+  box-shadow: 0 20px 40px -10px rgba(6, 27, 14, 0.15), 0 8px 16px -4px rgba(6, 27, 14, 0.08);
 }
 
 /* Safe Progressive Scroll Reveal */

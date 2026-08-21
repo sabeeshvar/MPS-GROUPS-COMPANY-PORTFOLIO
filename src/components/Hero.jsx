@@ -5,8 +5,9 @@ export function Hero() {
   return (
     <section id="home" className="relative pt-36 pb-24 md:pt-44 md:pb-32 overflow-hidden bg-constellation">
       
-      {/* Background Soft Glow Accents */}
-      <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-gradient-to-br from-[#fed488]/15 via-[#1b3022]/10 to-transparent rounded-full blur-3xl pointer-events-none" />
+      {/* Background Soft Glow Orbs for Glass Refraction */}
+      <div className="absolute top-10 left-1/4 w-96 h-96 glow-orb-gold rounded-full pointer-events-none" />
+      <div className="absolute top-40 right-1/4 w-96 h-96 glow-orb-green rounded-full pointer-events-none" />
 
       {/* Faint Decorative SVG Curved Lines Accents */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-25">
@@ -55,7 +56,7 @@ export function Hero() {
 
             <a
               href="#products"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-[#775a19] glass-pill hover:bg-[#fed488]/50 rounded-md shadow-sm transition-all transform hover:-translate-y-0.5"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-[#775a19] bg-[#fed488]/20 backdrop-blur-md hover:bg-[#fed488]/40 border border-[#775a19]/30 rounded-md shadow-sm transition-all transform hover:-translate-y-0.5"
             >
               <span>View Product Lineup</span>
               <ChevronRight className="w-4 h-4" />
@@ -64,15 +65,15 @@ export function Hero() {
 
           {/* Quick Highlight Pills */}
           <div className="pt-8 flex flex-wrap justify-center items-center gap-6 text-xs text-[#434843] font-semibold border-t border-[#c3c8c1]/30 max-w-2xl mx-auto">
-            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/50 backdrop-blur-sm border border-[#c3c8c1]/40">
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full glass-card border border-[#c3c8c1]/40">
               <ShieldCheck className="w-4 h-4 text-[#775a19]" />
               <span>100% Bio-degradable & Plastic-Free</span>
             </div>
-            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/50 backdrop-blur-sm border border-[#c3c8c1]/40">
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full glass-card border border-[#c3c8c1]/40">
               <Sprout className="w-4 h-4 text-[#775a19]" />
               <span>Native Seed Sprouting Technology</span>
             </div>
-            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/50 backdrop-blur-sm border border-[#c3c8c1]/40">
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full glass-card border border-[#c3c8c1]/40">
               <div className="w-2 h-2 rounded-full bg-[#775a19]" />
               <span>MSME Registered Enterprise</span>
             </div>

@@ -30,8 +30,12 @@ export function BusinessModel() {
   ];
 
   return (
-    <section id="business-model" className="py-20 bg-[#f6f3f2]/60 backdrop-blur-md border-b border-[#c3c8c1]/30">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="business-model" className="py-20 bg-[#f6f3f2]/60 backdrop-blur-md border-b border-[#c3c8c1]/30 relative overflow-hidden">
+      
+      {/* Background Glow Orb */}
+      <div className="absolute top-1/3 right-10 w-96 h-96 glow-orb-gold rounded-full pointer-events-none" />
+
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16 reveal-init">
@@ -55,7 +59,7 @@ export function BusinessModel() {
             return (
               <div
                 key={idx}
-                className="relative p-6 sm:p-8 rounded-xl glass-card flex flex-col justify-between card-hover-lift"
+                className="relative p-6 sm:p-8 rounded-2xl glass-card flex flex-col justify-between card-hover-lift"
               >
                 {/* Connecting Arrow for Desktop */}
                 {idx < steps.length - 1 && (

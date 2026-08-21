@@ -54,8 +54,12 @@ export function Products() {
   ];
 
   return (
-    <section id="products" className="py-20 bg-[#f6f3f2]/60 backdrop-blur-md border-b border-[#c3c8c1]/30">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="products" className="py-20 bg-[#f6f3f2]/60 backdrop-blur-md border-b border-[#c3c8c1]/30 relative overflow-hidden">
+      
+      {/* Background Glow Orb */}
+      <div className="absolute -top-20 right-10 w-96 h-96 glow-orb-green rounded-full pointer-events-none" />
+
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-14 reveal-init">
@@ -78,7 +82,7 @@ export function Products() {
             return (
               <div
                 key={product.id}
-                className="relative flex flex-col justify-between p-6 sm:p-8 rounded-xl glass-card card-hover-lift"
+                className="relative flex flex-col justify-between p-6 sm:p-8 rounded-2xl glass-card card-hover-lift"
               >
                 <div>
                   {/* Status Badge */}
@@ -93,7 +97,7 @@ export function Products() {
                   </div>
 
                   {/* Icon & Title */}
-                  <div className="w-12 h-12 rounded-lg bg-[#1b3022]/90 backdrop-blur-md border border-[#fed488]/30 text-[#fed488] flex items-center justify-center mb-4 shadow-md">
+                  <div className="w-12 h-12 rounded-xl bg-[#1b3022]/90 backdrop-blur-md border border-[#fed488]/30 text-[#fed488] flex items-center justify-center mb-4 shadow-md">
                     <IconComp className="w-6 h-6" />
                   </div>
 

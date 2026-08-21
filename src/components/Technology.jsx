@@ -31,7 +31,11 @@ export function Technology() {
 
   return (
     <section id="technology" className="py-20 bg-[#fcf9f8] relative overflow-hidden border-b border-[#c3c8c1]/30">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      {/* Background Glow Orb */}
+      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-96 h-96 glow-orb-green rounded-full pointer-events-none" />
+
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16 reveal-init">
@@ -54,7 +58,7 @@ export function Technology() {
             return (
               <div
                 key={idx}
-                className="p-6 sm:p-8 rounded-xl glass-card flex flex-col justify-between card-hover-lift"
+                className="p-6 sm:p-8 rounded-2xl glass-card flex flex-col justify-between card-hover-lift"
               >
                 <div>
                   <div className="flex items-center justify-between mb-6">

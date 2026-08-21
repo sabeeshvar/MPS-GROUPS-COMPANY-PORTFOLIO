@@ -4,7 +4,11 @@ import { Eye, Target, Sparkles, Heart } from 'lucide-react';
 export function About() {
   return (
     <section id="about" className="py-20 bg-[#fcf9f8] relative overflow-hidden border-b border-[#c3c8c1]/30">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      {/* Glow Orbs */}
+      <div className="absolute top-1/2 left-10 -translate-y-1/2 w-80 h-80 glow-orb-gold rounded-full pointer-events-none" />
+
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-4xl mx-auto space-y-4 mb-16 reveal-init">
@@ -24,7 +28,7 @@ export function About() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto reveal-init">
           
           {/* Card 1 — Our Vision */}
-          <div className="p-8 rounded-xl glass-card flex flex-col justify-between card-hover-lift">
+          <div className="p-8 sm:p-10 rounded-2xl glass-card flex flex-col justify-between card-hover-lift">
             <div>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-14 h-14 rounded-xl bg-[#061b0e]/90 text-[#fed488] border border-[#fed488]/30 flex items-center justify-center shadow-md backdrop-blur-md shrink-0">
@@ -52,7 +56,7 @@ export function About() {
           </div>
 
           {/* Card 2 — Our Mission */}
-          <div className="p-8 rounded-xl glass-card-container text-[#fcf9f8] flex flex-col justify-between card-hover-lift">
+          <div className="p-8 sm:p-10 rounded-2xl glass-card-container text-[#fcf9f8] flex flex-col justify-between card-hover-lift">
             <div>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-14 h-14 rounded-xl bg-[#fed488] text-[#061b0e] flex items-center justify-center shadow-md shrink-0">
