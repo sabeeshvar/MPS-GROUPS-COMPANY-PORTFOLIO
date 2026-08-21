@@ -26,7 +26,13 @@
   background-size: 28px 28px;
 }
 
-/* Gradient text effect on hero headline (green to gold, top to bottom) */
+/* Hero Multi-line Gradient Text (Deep Forest Green to Warm Gold) */
+.gradient-text-hero {
+  background: linear-gradient(180deg, #061b0e 0%, #1b3022 35%, #775a19 75%, #b48524 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 .gradient-text-green-gold {
   background: linear-gradient(180deg, #061b0e 0%, #775a19 100%);
   -webkit-background-clip: text;
@@ -91,6 +97,34 @@
   filter: blur(80px);
 }
 
+/* Staggered Floating Particles Animation */
+@keyframes float-particle-1 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-16px) rotate(6deg); }
+}
+
+@keyframes float-particle-2 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(14px) rotate(-8deg); }
+}
+
+@keyframes float-particle-3 {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-20px) scale(1.15); }
+}
+
+.animate-particle-1 {
+  animation: float-particle-1 8s ease-in-out infinite;
+}
+
+.animate-particle-2 {
+  animation: float-particle-2 10s ease-in-out infinite 1s;
+}
+
+.animate-particle-3 {
+  animation: float-particle-3 12s ease-in-out infinite 2s;
+}
+
 /* Hover Lift and Glow Effects */
 .nav-link-hover {
   position: relative;
@@ -153,5 +187,10 @@ html.js-enabled .fade-up.in {
   }
   .card-hover-lift:hover {
     transform: none !important;
+  }
+  .animate-particle-1,
+  .animate-particle-2,
+  .animate-particle-3 {
+    animation: none !important;
   }
 }

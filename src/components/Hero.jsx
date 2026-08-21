@@ -1,7 +1,21 @@
 import React from 'react';
-import { ArrowRight, Sparkles, Sprout, ShieldCheck, ChevronRight } from 'lucide-react';
+import { ArrowRight, Sparkles, Sprout, ShieldCheck, ChevronRight, Leaf, Circle } from 'lucide-react';
 
 export function Hero() {
+  // Scattered decorative dots configuration
+  const dots = [
+    { top: '12%', left: '15%', size: 'w-1.5 h-1.5', color: 'bg-[#fed488]/50', anim: 'animate-particle-1' },
+    { top: '18%', left: '82%', size: 'w-2.5 h-2.5', color: 'bg-[#775a19]/35', anim: 'animate-particle-2' },
+    { top: '28%', left: '8%', size: 'w-2 h-2', color: 'bg-[#1b3022]/35', anim: 'animate-particle-3' },
+    { top: '35%', left: '92%', size: 'w-1.5 h-1.5', color: 'bg-[#fed488]/60', anim: 'animate-particle-1' },
+    { top: '48%', left: '12%', size: 'w-2.5 h-2.5', color: 'bg-[#b4cdb8]/45', anim: 'animate-particle-2' },
+    { top: '58%', left: '88%', size: 'w-2 h-2', color: 'bg-[#775a19]/40', anim: 'animate-particle-3' },
+    { top: '68%', left: '18%', size: 'w-1.5 h-1.5', color: 'bg-[#fed488]/50', anim: 'animate-particle-1' },
+    { top: '75%', left: '80%', size: 'w-2.5 h-2.5', color: 'bg-[#1b3022]/30', anim: 'animate-particle-2' },
+    { top: '22%', left: '48%', size: 'w-1 h-1', color: 'bg-[#fed488]/40', anim: 'animate-particle-3' },
+    { top: '64%', left: '52%', size: 'w-1.5 h-1.5', color: 'bg-[#775a19]/30', anim: 'animate-particle-1' },
+  ];
+
   return (
     <section id="home" className="relative pt-36 pb-24 md:pt-44 md:pb-32 overflow-hidden bg-constellation">
       
@@ -9,19 +23,47 @@ export function Hero() {
       <div className="absolute top-10 left-1/4 w-96 h-96 glow-orb-gold rounded-full pointer-events-none" />
       <div className="absolute top-40 right-1/4 w-96 h-96 glow-orb-green rounded-full pointer-events-none" />
 
-      {/* Faint Decorative SVG Curved Lines Accents */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-25">
-        <svg className="absolute -top-24 -left-24 w-[600px] h-[600px] text-[#775a19]" viewBox="0 0 600 600" fill="none" stroke="currentColor">
-          <path d="M0,300 C150,100 350,500 600,300" strokeWidth="2" strokeDasharray="6 6" />
-          <path d="M50,150 C200,450 400,150 550,450" strokeWidth="1.5" />
-        </svg>
-        <svg className="absolute -bottom-20 -right-20 w-[500px] h-[500px] text-[#061b0e]" viewBox="0 0 500 500" fill="none" stroke="currentColor">
-          <circle cx="250" cy="250" r="200" strokeWidth="1" strokeDasharray="4 8" />
-          <path d="M100,250 C150,100 350,400 400,250" strokeWidth="2" />
+      {/* Floating Particles Layer */}
+      <div className="absolute inset-0 pointer-events-none overflow-hidden z-0">
+        {dots.map((dot, idx) => (
+          <div
+            key={idx}
+            className={`absolute rounded-full ${dot.size} ${dot.color} ${dot.anim}`}
+            style={{ top: dot.top, left: dot.left }}
+          />
+        ))}
+
+        {/* Scattered Eco Icon Accents */}
+        <div className="absolute top-[20%] left-[6%] text-[#775a19]/25 animate-particle-1">
+          <Leaf className="w-5 h-5" />
+        </div>
+        <div className="absolute top-[30%] right-[8%] text-[#1b3022]/25 animate-particle-2">
+          <Sprout className="w-6 h-6" />
+        </div>
+        <div className="absolute top-[65%] left-[9%] text-[#fed488]/30 animate-particle-3">
+          <Sparkles className="w-4 h-4" />
+        </div>
+        <div className="absolute top-[72%] right-[12%] text-[#775a19]/20 animate-particle-1">
+          <Circle className="w-4 h-4" />
+        </div>
+      </div>
+
+      {/* Faint Circular Orbit Line behind Headline */}
+      <div className="absolute inset-0 pointer-events-none flex items-center justify-center z-0">
+        <svg className="w-[700px] h-[700px] opacity-25" viewBox="0 0 700 700" fill="none">
+          <circle cx="350" cy="350" r="320" stroke="#775a19" strokeWidth="0.75" strokeDasharray="6 10" />
+          <circle cx="350" cy="350" r="260" stroke="#061b0e" strokeWidth="0.5" strokeDasharray="3 8" opacity="0.4" />
         </svg>
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Existing Faint Curved Lines */}
+      <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-25 z-0">
+        <svg className="absolute -top-24 -left-24 w-[600px] h-[600px] text-[#775a19]" viewBox="0 0 600 600" fill="none" stroke="currentColor">
+          <path d="M0,300 C150,100 350,500 600,300" strokeWidth="2" strokeDasharray="6 6" />
+        </svg>
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center space-y-8 reveal-init">
           
           {/* Glassmorphic Uppercase Tagline Badge */}
@@ -30,12 +72,10 @@ export function Hero() {
             <span>Sustainable Packaging · Circular Innovation · India</span>
           </div>
 
-          {/* Large Bold Multi-line Headline with Gradient Text */}
-          <h1 className="font-heading font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight leading-[1.1] text-[#061b0e]">
-            Turning Waste Into Growth Through{' '}
-            <span className="gradient-text-green-gold block mt-2">
-              Sustainable Innovation
-            </span>
+          {/* Multi-line Headline with Top-to-Bottom Green to Gold Gradient */}
+          <h1 className="font-heading font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight leading-[1.15] gradient-text-hero">
+            Turning Waste Into Growth<br />
+            Through Sustainable Innovation
           </h1>
 
           {/* Subtext Paragraph */}
