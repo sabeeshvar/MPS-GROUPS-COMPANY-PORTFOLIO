@@ -19,9 +19,12 @@ export function Navbar() {
 
   const navLinks = [
     { name: 'Home', href: '#home' },
+    { name: 'About', href: '#about' },
     { name: 'Products', href: '#products' },
     { name: 'GrowPack™', href: '#growpack' },
-    { name: 'Problem & Solution', href: '#problem' },
+    { name: 'Customers', href: '#customers' },
+    { name: 'Technology', href: '#technology' },
+    { name: 'Business Model', href: '#business-model' },
     { name: 'How It Works', href: '#how-it-works' },
     { name: 'Our Story', href: '#our-story' },
     { name: 'Team', href: '#team' },
